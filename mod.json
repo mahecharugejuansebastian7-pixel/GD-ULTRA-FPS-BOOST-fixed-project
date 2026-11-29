@@ -1,0 +1,11 @@
+{
+    "geode": "$GEODE_VERSION",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "SrCube.gdultrafpsbooster",
+    "name": "GD ULTRA FPS BOOSTER",
+    "version": "v1.0.0",
+    "developer": "SrCube",
+    "description": "ANTILAG ULTRA \u2014 performance tools and level optimization."
+}
